@@ -1,0 +1,47 @@
+# Python / uv
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+build/
+dist/
+
+# Node / Electron / UI build outputs
+node_modules/
+ui/node_modules/
+ui/dist/
+ui/dist-electron/
+ui/.vite/
+npm-debug.log*
+
+# Local environment, secrets, models & runtime state
+.env
+.env.*
+!.env.example
+.qwenpaw/
+*.onnx
+*.onnx.json
+*.bin
+*.pt
+*.pth
+*.safetensors
+*.log
+*.pid
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/

@@ -1,0 +1,46 @@
+{
+  "mcpServers": {
+    "linux_desktop": {
+      "name": "linux_desktop",
+      "description": "Linux/Hyprland app launcher, window manager, system volume/brightness/media, and desktop browser opener",
+      "enabled": true,
+      "transport": "stdio",
+      "command": "/path/to/qwen-voice-agent/.venv/bin/python",
+      "args": [
+        "/path/to/qwen-voice-agent/mcp/linux_desktop_mcp.py"
+      ]
+    },
+    "filesystem_home": {
+      "name": "filesystem_home",
+      "description": "Optional Node MCP filesystem server scoped to ~/Projects (enable if npx + package installed)",
+      "enabled": false,
+      "transport": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "~/Projects"
+      ]
+    },
+    "fetch": {
+      "name": "fetch",
+      "description": "Optional MCP web fetch server (requires uvx mcp-server-fetch)",
+      "enabled": false,
+      "transport": "stdio",
+      "command": "uvx",
+      "args": [
+        "mcp-server-fetch"
+      ]
+    },
+    "time": {
+      "name": "time",
+      "description": "Optional MCP timezone/time server (requires uvx mcp-server-time)",
+      "enabled": false,
+      "transport": "stdio",
+      "command": "uvx",
+      "args": [
+        "mcp-server-time"
+      ]
+    }
+  }
+}
