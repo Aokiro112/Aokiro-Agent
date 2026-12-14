@@ -1,4 +1,4 @@
-# Aokiro Agent — Fully Local Qwen AI Voice Assistant
+# Aokiro Agent: Fully Local Qwen AI Voice Assistant
 
 A **100% local, privacy-first Linux AI voice assistant** powered by **Qwen** (`qwen2.5-coder:3b`) through **Ollama**, built on top of the official **[QwenPaw](https://github.com/agentscope-ai/QwenPaw)** (`agentscope-ai/QwenPaw`) runtime with an **OpenAI-style floating 4-dots Electron overlay**, offline **`"aokiro"`** wake-word detection, **`faster-whisper`** speech recognition, **Piper ONNX** TTS, and native **MCP** computer control.
 
@@ -93,7 +93,7 @@ Always-On-Top Floating 4-Dots UI (Electron 42 + React + Canvas, Hyprland pin=tru
 ## Prerequisites
 
 - **OS:** Linux (tested on Arch Linux + Hyprland Wayland; works on X11/Wayland desktops too)
-- **Python:** 3.11–3.13 (`uv` recommended)
+- **Python:** 3.11 to 3.13 (`uv` recommended)
 - **Node.js & Electron:** Node 18+ and `electron42` (or system Electron) for the overlay UI
 - **Ollama:** Installed with `qwen2.5-coder:3b` pulled (`ollama pull qwen2.5-coder:3b`)
 - **System Audio / Desktop Utilities:** PipeWire (`wpctl`), `playerctl`, `brightnessctl`, and optional `wtype` (Wayland key activation for media players)
@@ -221,4 +221,4 @@ Edit `~/.qwenpaw/workspaces/default/agent.json` under `mcp.clients` (see `config
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT (see [LICENSE](LICENSE)).
